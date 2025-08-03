@@ -1,4 +1,4 @@
-# Spotify Wrapped Clone
+# Spotify Wrapped On Demand
 
 A web application that creates a personalized music summary similar to Spotify Wrapped, showing your top tracks, artists, and genres from different time periods.
 
