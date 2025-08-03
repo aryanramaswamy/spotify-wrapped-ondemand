@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify Wrapped Clone</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Spotify Wrapped Clone</h1>
+        <button id="login-button">Login with Spotify</button>
+        <button id="logout-button" style="display:none;">Logout</button>
+        <div id="time-frame-buttons">
+            <button class="time-frame" data-time-range="short_term">4 Weeks</button>
+            <button class="time-frame" data-time-range="medium_term">6 Months</button>
+            <button class="time-frame" data-time-range="long_term">All Time</button>
+        </div>
+        <div id="content">
+            <div class="section" id="top-tracks-section">
+                <h2>Your Top Tracks</h2>
+                <ul id="top-tracks"></ul>
+            </div>
+            <div class="section" id="top-artists-section">
+                <h2>Your Top Artists</h2>
+                <ul id="top-artists"></ul>
+            </div>
+            <div class="section" id="top-genres-section">
+                <h2>Your Top Genres</h2>
+                <ul id="top-genres"></ul>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

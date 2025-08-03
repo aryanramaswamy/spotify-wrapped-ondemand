@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+}
+
+button {
+  background-color: #1db954;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 25px;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #1ed760;
+}
+
+#time-frame-buttons {
+  margin: 20px 0;
+}
+
+#content {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  display: none;
+}
+
+.section {
+  flex: 1;
+  margin: 0 10px;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  margin: 10px 0;
+  display: flex;
+  align-items: center;
+}
+
+li img {
+  margin-right: 10px;
+  border-radius: 10%;
+  width: 64px;
+  height: 64px;
+  object-fit: cover;
+}
+
+li .track-info {
+  display: flex;
+  flex-direction: column;
+}
+
+li .track-info .track-name {
+  font-weight: bold;
+}
+
+li .track-info .artist-name {
+  font-size: 0.9em;
+  color: #b3b3b3;
+}
